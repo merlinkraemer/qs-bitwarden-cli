@@ -8,11 +8,11 @@ const { createSuite, read, readPluginSource } = require("./harness")
 
 
 const panelSrc = readPluginSource("Panel.qml")
-const wheelSrc = read("WheelScroll.qml")
+const wheelSrc = read("BwWheelScroll.qml")
 
 const { check, done } = createSuite("scrolling")
 
-check("WheelScroll exists", wheelSrc !== "", "WheelScroll.qml is missing")
+check("BwWheelScroll exists", wheelSrc !== "", "BwWheelScroll.qml is missing")
 
 // --- the component ------------------------------------------------------------
 
@@ -49,13 +49,13 @@ const scrollViews = [
 
 for (const view of scrollViews) {
   check(`${view} scrolls at the panel's rate`,
-    new RegExp(`WheelScroll \\{ view: ${view} \\}`).test(panelSrc),
+    new RegExp(`BwWheelScroll \\{ view: ${view} \\}`).test(panelSrc),
     `${view} still scrolls at the platform default`)
 }
 
 check("every scrolling view is accounted for",
-  (panelSrc.match(/WheelScroll \{/g) || []).length === scrollViews.length,
-  `${(panelSrc.match(/WheelScroll \{/g) || []).length} handlers for ${scrollViews.length} views`)
+  (panelSrc.match(/BwWheelScroll \{/g) || []).length === scrollViews.length,
+  `${(panelSrc.match(/BwWheelScroll \{/g) || []).length} handlers for ${scrollViews.length} views`)
 
 check("and every one of them has a scrollbar, so the list is the same list",
   (panelSrc.match(/ScrollBar\.vertical:/g) || []).length === scrollViews.length,

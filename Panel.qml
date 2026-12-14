@@ -1204,7 +1204,7 @@ Panel {
           flickableDirection: Flickable.VerticalFlick
           ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          WheelScroll { view: sendFlick }
+          BwWheelScroll { view: sendFlick }
 
           Column {
             id: sendCol
@@ -1574,7 +1574,7 @@ Panel {
           flickableDirection: Flickable.VerticalFlick
           ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          WheelScroll { view: fpFlick }
+          BwWheelScroll { view: fpFlick }
 
           Column {
             id: fpCol
@@ -1700,7 +1700,7 @@ Panel {
           flickableDirection: Flickable.VerticalFlick
           ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          WheelScroll { view: genFlick }
+          BwWheelScroll { view: genFlick }
 
           Column {
             id: genCol
@@ -2042,7 +2042,7 @@ Panel {
           flickableDirection: Flickable.VerticalFlick
           ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          WheelScroll { view: pinFlick }
+          BwWheelScroll { view: pinFlick }
 
           Column {
             id: pinCol
@@ -2192,7 +2192,7 @@ Panel {
           flickableDirection: Flickable.VerticalFlick
           ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-          WheelScroll { view: setupFlick }
+          BwWheelScroll { view: setupFlick }
 
           Column {
             id: setupCol
@@ -2460,7 +2460,7 @@ Panel {
               policy: ScrollBar.AsNeeded
             }
 
-            WheelScroll { view: settingsFlick }
+            BwWheelScroll { view: settingsFlick }
 
             // Recompute the pinned section as the view moves or resizes (the
             // resize a frame later, after layout).
@@ -3550,7 +3550,7 @@ Panel {
               currentIndex: root.vault.selectedIndex
               ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-              WheelScroll { view: itemsListView }
+              BwWheelScroll { view: itemsListView }
 
               delegate: BorderSurface {
                 id: itemRow
@@ -3906,7 +3906,7 @@ Panel {
               flickableDirection: Flickable.VerticalFlick
               ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-              WheelScroll { view: filterOptionsList }
+              BwWheelScroll { view: filterOptionsList }
 
               // Keep the keyboard cursor in view when it runs past the fold.
               function revealCursor() {
@@ -4154,7 +4154,7 @@ Panel {
             flickableDirection: Flickable.VerticalFlick
             ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-            WheelScroll { view: detailFlickable }
+            BwWheelScroll { view: detailFlickable }
 
             Column {
               id: detailContentColumn
@@ -4934,7 +4934,7 @@ Panel {
             flickableDirection: Flickable.VerticalFlick
             ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-            WheelScroll { view: editFlickable }
+            BwWheelScroll { view: editFlickable }
 
             Column {
               id: editFormCol
@@ -5034,7 +5034,7 @@ Panel {
                   flickableDirection: Flickable.VerticalFlick
                   ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-                  WheelScroll { view: folderPickList }
+                  BwWheelScroll { view: folderPickList }
 
                   Column {
                     id: folderPickCol
@@ -5126,7 +5126,7 @@ Panel {
                   flickableDirection: Flickable.VerticalFlick
                   ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-                  WheelScroll { view: orgPickList }
+                  BwWheelScroll { view: orgPickList }
 
                   Column {
                     id: orgPickCol
@@ -5202,7 +5202,7 @@ Panel {
                     flickableDirection: Flickable.VerticalFlick
                     ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
 
-                    WheelScroll { view: collectionList }
+                    BwWheelScroll { view: collectionList }
 
                     Column {
                       id: collectionCol
